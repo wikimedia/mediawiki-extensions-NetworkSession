@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"networksession-desc": "El zonta un SessionProvider bazà su l’indiriso IP configurà e un token segreto",
+	"networksession-only-api-request": "L’autorizasion de NetworkSession ła xe vàłida soło par richieste API.",
+	"networksession-only-https": "L’autorizasion de NetworkSession ła xe vàłida soło par richieste HTTPS.",
+	"networksession-invalid-config-ip-ranges": "El <var>ip_ranges</var> configurà in NetworkSessionProvider el ga da èsar un array.",
+	"networksession-invalid-config-token": "El <var>token</var> configurà in NetworkSessionProvider el ga da èsar na stringa.",
+	"networksession-invalid-config-username": "El <var>username</var> configurà in NetworkSessionProvider el ga da èsar na stringa.",
+	"networksession-invalid-config-multiple-matches": "Pì utensa configurà łe corisponde a ła richiesta, ma ghe ne xe consentìa una soła.",
+	"networksession-no-token-match": "El token de autorizasion de NetworkSession fornìo no’l se ga autenticà."
+}
