@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"networksession-desc": "ترتیب ݙتے گئے IP پتے تے خفیہ ٹوکن تے مبنی SessionProvider شامل کریندے",
+	"networksession-only-api-request": "NetworkSession اجازت صرف API درخواستاں کیتے درست ہے۔",
+	"networksession-only-https": "NetworkSession اجازت صرف HTTPS درخواستاں کیتے درست ہے۔",
+	"networksession-invalid-config-ip-ranges": "NetworkSessionProvider وچ ترتیب ݙتے گئے <var>ip_ranges</var> ہک صف ہووݨے چاہیدن۔",
+	"networksession-invalid-config-token": "NetworkSessionProvider وچ ترتیب ݙتا گیا <var>token</var> ہک سٹرنگ ہووݨا چاہیدا ہے۔",
+	"networksession-invalid-config-username": "NetworkSessionProvider وچ ترتیب ݙتا گیا <var>username</var> ہک سٹرنگ ہووݨا چاہیدا ہے۔",
+	"networksession-invalid-config-multiple-matches": "کئی ترتیب ݙتے گئے صارف درخواست نال مل گئے، پر صرف ہک دی اجازت ہے۔",
+	"networksession-no-token-match": "ݙتا گیا NetworkSession اجازت ٹوکن تصدیق وچ ناکام تھی گیا۔"
+}
